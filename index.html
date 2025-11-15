@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Labubu Latte Lounge</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== Header & Navigation ===== -->
+  <header class="site-header">
+    <div class="container header-wrap">
+      <div class="logo">Labubu Latte Lounge</div>
+
+      <!-- Theme Toggle Button -->
+      <button id="themeToggle" class="theme-toggle">🌙</button>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav" aria-label="Primary">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">Our Story</a>
+        <a href="#contact">Contact</a>
+        <!-- Mobile Menu Button -->
+        <button id="navToggle" aria-controls="navMobile" aria-expanded="false">☰</button>
+      </nav>
+    </div>
+
+    <!-- Mobile Navigation -->
+    <div id="navMobile" class="nav-mobile" hidden>
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">Our Story</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== Hero Section ===== -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1>Warm mugs, soft vibes, and Labubu magic ✨</h1>
+          <p>Your cozy corner for cute comfort & coffee love</p>
+          <button data-open="reserve">Reserve Your Cozy Spot</button>
+        <a href="#location" class="find-btn">Find Us</a>
+
+        </div>
+
+        <!-- Animated Labubu Badge -->
+        <div class="labubu-badge">
+          <img src="images/logo.png" alt="Labubu mascot">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Menu Slider ===== -->
+    <section id="menu" class="menu section">
+      <h2>Featured Drinks</h2>
+      <div class="slider">
+        <div class="slider-track">
+
+          <!-- Drink Cards -->
+          <article class="card">
+            <div class="img"><img src="images/pink.png"></div>
+            <h3>Labubu Latte</h3>
+            <p>Signature pink latte with creamy milk & espresso</p>
+            <p class="price">$4.00</p>
+          </article>
+
+          <article class="card">
+            <div class="img"><img src="images/toffee.png"></div>
+            <h3>Cloud Cappuccino</h3>
+            <p>Fluffy foam topped espresso cloud</p>
+            <p class="price">$3.50</p>
+          </article>
+
+          <article class="card">
+            <div class="img"><img src="images/drinkthree.png"></div>
+            <h3>Bold Espresso</h3>
+            <p>Caramel drizzle with latte</p>
+            <p class="price">$3.00</p>
+          </article>
+
+          <article class="card">
+            <div class="img"><img src="images/drinkfour.png"></div>
+            <h3>Mocha Dream</h3>
+            <p>Chocolate meets espresso in a cozy blend</p>
+            <p class="price">$4.20</p>
+          </article>
+
+          <article class="card">
+            <div class="img"><img src="images/drinkfive.png"></div>
+            <h3>Vanilla Sweet Brew</h3>
+            <p>Vanilla-infused latte for gentle mornings</p>
+            <p class="price">$3.90</p>
+          </article>
+
+          <article class="card">
+            <div class="img"><img src="images/matcha.png"></div>
+            <h3>Matcha Rush</h3>
+            <p>Warm matcha with strawberry syrup</p>
+            <p class="price">$4.30</p>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- Slider Buttons -->
+      <div class="slider-controls">
+        <button class="prev" aria-label="Previous" data-prev>‹</button>
+        <button class="next" aria-label="Next" data-next>›</button>
+      </div>
+    </section>
+
+    <!-- ===== About Section ===== -->
+    <section id="about" class="about section">
+      <h2>Our Story</h2>
+      <div class="about-wrap">
+        <div class="img">
+          <img src="images/labubus.jpg" alt="Labubu story">
+        </div>
+        <p>
+          Labubu Latte Lounge was born from a love of cozy corners, warm hearts, and adorable coffee moments.
+          Inspired by Labubu’s playful spirit, our café mixes soft pastel aesthetics with handcrafted drinks
+          made with love. Every cup is brewed to bring joy, comfort, and a sprinkle of cuteness to your day.
+          Come sip, smile, and stay awhile!
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== FAQ Section ===== -->
+    <section id="faq" class="faq section">
+      <h2>Frequently Asked Questions</h2>
+
+      <!-- FAQ Accordion -->
+      <div class="acc">
+        <button class="acc-btn" aria-expanded="false" aria-controls="a1">Do you have non-dairy milk options?</button>
+        <div class="acc-panel" id="a1" hidden><p>Yes! We offer oat, almond, and soy milk 💖</p></div>
+      </div>
+
+      <div class="acc">
+        <button class="acc-btn" aria-expanded="false" aria-controls="a2">Do you accept reservations?</button>
+        <div class="acc-panel" id="a2" hidden><p>Yes! Weekends can get busy so reservations are recommended.</p></div>
+      </div>
+
+      <div class="acc">
+        <button class="acc-btn" aria-expanded="false" aria-controls="a3">Is there Wi-Fi?</button>
+        <div class="acc-panel" id="a3" hidden><p>Of course! Free Wi-Fi for all our cozy guests ☕✨</p></div>
+      </div>
+    </section>
+
+    <!-- ===== Contact Section ===== -->
+    <section id="contact" class="contact section">
+      <h2>Get in Touch</h2>
+      <form novalidate aria-describedby="formErr">
+        <label>Name <input name="name" required placeholder="Your name"></label>
+        <label>Email <input type="email" name="email" required placeholder="you@example.com"></label>
+        <label>Message <textarea name="message" rows="4" minlength="20" required placeholder="Write your message here..."></textarea></label>
+        <p id="formErr" class="error" hidden>Please fill out all fields correctly ♡</p>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+    <section id="location" class="location section">
+      <h2>Visit Us</h2>
+      <div class="location-card">
+      <p>📍 <strong>Labubu Latte Lounge</strong></p>
+      <p>123 Cozy Street, Chiang Mai, Thailand</p>
+     <p>🕒 Open Daily: 9:00 AM – 6:00 PM</p>
+      </div>
+</section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year">2025</span> Labubu Latte Lounge · All rights reserved</small>
+      <nav class="legal">
+        <a href="#">Privacy Policy</a> · <a href="#">Terms & Conditions</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- ===== Reservation Modal ===== -->
+  <dialog id="modal-reserve">
+    <form method="dialog" class="modal">
+      <h3>Reserve a Table</h3>
+      <label>Date <input type="date" required></label>
+      <menu>
+        <button value="cancel">Cancel</button>
+        <button value="ok">Confirm</button>
+      </menu>
+    </form>
+  </dialog>
+
+  <!-- ===== Success Popup ===== -->
+  <div id="successPopup" class="popup" hidden>
+    <div class="popup-content">
+      <h3>Message Sent!</h3>
+      <p>Thanks for reaching out! Labubu will reply with cozy vibes soon ✨</p>
+      <button id="closePopup">OK</button>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

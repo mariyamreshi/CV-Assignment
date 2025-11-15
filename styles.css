@@ -1,0 +1,609 @@
+/* ================= ELEGANT DEEP ROSE PINK THEME ================= */
+:root {
+  --bg: #FFFFFF;          /* White background */
+  --surface: #F6D6E3;     /* Soft rose card background */
+  --text: #1F1F1F;        /* Readable dark text */
+  --muted: #6F6268;       /* Secondary text */
+  --accent: #E26A9A;      /* Rose pink buttons */
+  --accent-600: #C95C8A;  /* Button hover */
+  --gold: #B76E79;        /* Rose gold accent */
+  --border: #E9B9C9;      /* Soft rose border */
+  --ring: rgba(226, 106, 154, 0.35);
+}
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.6 'Poppins', system-ui, sans-serif;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.card .img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* fits everything inside */
+  border-radius: 12px;
+  display: block;
+  background: white; /* keeps clean background */
+}
+
+
+a {
+  text-decoration: none;
+  color: var(--accent);
+}
+
+a:hover {
+  color: var(--accent-600);
+}
+
+.container {
+  max-width: 1100px;
+  margin-inline: auto;
+  padding-inline: 4%;
+}
+
+section {
+  scroll-margin-top: 100px; /* Prevents header from covering section titles */
+}
+
+/* Center Contact heading */
+#contact h2 {
+  text-align: center;
+}
+
+#contact h2::after {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Center Contact section */
+#contact {
+  max-width: 500px;
+  margin: 0 auto 80px auto;
+}
+
+
+/* Elegant section headings */
+.section h2 {
+  margin: 0 0 16px 0;
+  font-weight: 700;
+  padding-bottom: 6px;
+}
+
+.section h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 3px;
+  background: var(--gold);
+  margin-top: 6px;
+  border-radius: 2px;
+}
+
+/* ================= HEADER ================= */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  z-index: 9999;
+  padding: 10px 0;
+}
+
+.header-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.nav a {
+  margin-left: 16px;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+#navToggle {
+  display: none;
+}
+
+/* Mobile Nav */
+.nav-mobile {
+  display: none;
+  padding: 8px 4%;
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.nav-mobile a {
+  display: block;
+  padding: 8px 0;
+  color: var(--muted);
+}
+
+/* ================= HERO ================= */
+/* ===== HERO FIX ===== */
+.hero {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+}
+
+.hero-content {
+  max-width: 1100px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.hero-text {
+  flex: 1;
+}
+.hero-text button {
+  background: #8B5E3C; /* coffee brown */
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.hero-text button:hover {
+  background: #6F4B2A;
+}
+
+.labubu-badge {
+  width: 180px; /* medium size */
+  height: 180px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 5px solid var(--gold);
+  animation: bounceSpin 2s infinite;
+  flex-shrink: 0;
+  margin-top: -20px; /* slightly higher like you asked */
+}
+.labubu-badge img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;  /* fits image perfectly inside circle */
+}
+
+
+/* Bouncy energetic animation */
+@keyframes bounceSpin {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  30% {
+    transform: translateY(-18px) rotate(6deg);
+  }
+  60% {
+    transform: translateY(-8px) rotate(-6deg);
+  }
+}
+
+/* Mobile version */
+@media (max-width: 900px) {
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .labubu-badge {
+    margin: 10px auto;
+  }
+}
+
+/* ================= SLIDER (MENU) ================= */
+.menu .slider {
+  max-width: 1100px;
+  margin: 0 auto;
+  overflow: hidden;
+  padding: 10px 0;
+}
+
+.menu .slider-track {
+  display: flex;
+  justify-content: flex-start; /* aligns first card correctly */
+  gap: 20px;
+  transition: transform 0.4s ease;
+}
+
+#menu {
+  max-width: 1100px;
+  margin: 0 auto; /* centers it */
+  padding-top: 20px;
+}
+
+.menu .card {
+  max-width: 320px;
+  flex: 0 0 320px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  transition: transform 0.2s ease;
+}
+
+.menu .card:hover {
+  transform: translateY(-5px); /* hover pop */
+}
+
+.menu .card .img {
+  height: 170px;
+  background: white;
+  border: 2px dashed var(--border);
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.slider-controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.slider-controls button {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.slider-controls button:hover {
+  background: var(--accent-600);
+}
+
+/* ================= ABOUT ================= */
+.about-wrap {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.about-wrap {
+  max-width: 1100px;   /* keeps it from going full screen */
+  margin: 0 auto;      /* centers the section */
+  padding: 20px;       /* adds breathing space */
+}
+
+
+
+.about .img {
+  flex: 1;
+  max-width: 450px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.about .img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* makes it fit nicely */
+  border-radius: 12px;
+}
+
+
+.about p {
+  flex: 1;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+#about {
+  margin-top:80px;
+}
+
+#about h2 {
+  text-align: center;
+}
+
+#about h2::after {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+
+/* ================= FAQ ================= */
+.acc {
+  border-top: 1px solid var(--border);
+}
+
+.acc-btn {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  padding: 16px 0;
+  font-weight: 700;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.acc-panel {
+  padding-bottom: 16px;
+}
+
+/* Center FAQ heading */
+#faq h2 {
+  text-align: center;
+}
+
+#faq h2::after {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Center FAQ section */
+#faq {
+  max-width: 800px;
+  margin: 0 auto 60px auto;
+}
+
+
+
+/* ================= FORM ================= */
+form {
+  display: grid;
+  gap: 12px;
+  max-width: 520px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  font: inherit;
+  background: white;
+  color: var(--text);
+}
+
+input:focus,
+textarea:focus {
+  outline: 2px solid var(--ring);
+  border-color: var(--accent);
+}
+
+button[type="submit"] {
+  background: var(--accent);
+  color: white;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover {
+  background: var(--accent-600);
+}
+
+/* ===== Location Section ===== */
+#location h2 {
+  text-align: center;
+}
+
+.location-card {
+  max-width: 500px;
+  margin: 0 auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 18px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 500;
+  margin-bottom: 50px;
+  color: var(--text);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+#location h2 {
+  text-align: center;
+}
+
+#location h2::after {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Find Us button (Hero) */
+.find-btn {
+  display: inline-block;
+  margin-left: 10px;
+  background: var(--accent);
+  color: white;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.find-btn:hover {
+  background: var(--accent-600);
+}
+
+
+/* ================= FOOTER ================= */
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding: 24px 0;
+  color: var(--muted);
+}
+
+.site-footer .container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+@media (max-width: 768px) {
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  /* Show the mobile menu button */
+  #navToggle {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    border: 0;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  /* Hide desktop nav on mobile */
+  .nav a {
+    display: none;
+  }
+
+  /* Show mobile nav container */
+  .nav-mobile {
+    display: block;
+    width: 100%;
+    text-align: center;
+  }
+
+  #navMobile a {
+    display: block;
+    padding: 12px;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+  }
+
+  #navMobile[hidden] {
+    display: none !important;
+  }
+
+  /* Responsive drink cards */
+  .menu .card {
+    flex: 0 0 calc((100% - 16px) / 2);
+  }
+}
+
+
+@media (max-width: 500px) {
+  .menu .card {
+    flex: 0 0 100%;
+  }
+}
+
+body {
+  padding-top: 80px; /* Makes room for fixed header */
+}
+
+/* ===== Success Popup ===== */
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+}
+
+.popup-content {
+  background: #fff;
+  padding: 20px 30px;
+  border-radius: 14px;
+  text-align: center;
+  max-width: 350px;
+  border: 2px solid var(--gold);
+}
+
+.popup-content h3 {
+  margin-top: 0;
+}
+
+#closePopup {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  margin-top: 12px;
+  cursor: pointer;
+}
+
+#successPopup[hidden] {
+  display: none !important;
+}
+
+.theme-toggle {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  margin-left: 16px;
+}
+
+/* Dark mode */
+.dark-mode {
+  background-color: #000;
+  color: white;
+}
+
+.dark-mode a {
+  color: white;
+}
+
+.dark-mode .card {
+  background-color: #111;
+  border-color: #333;
+}
+
+.dark-mode .hero-text button,
+.dark-mode button,
+.dark-mode #closePopup {
+  background-color: #444;
+  color: white;
+}
+
+.dark-mode input,
+.dark-mode textarea {
+  background-color: #111;
+  color: white;
+  border-color: #444;
+}
+
